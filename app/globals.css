@@ -12,15 +12,71 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .typewriter-cursor {
+    animation: none;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.layout-container {
+  width: min(calc(100% - 40px), 1100px);
+  margin-inline: auto;
+}
+
+.typewriter-shell {
+  display: inline-grid;
+  grid-template-areas: "content";
+  white-space: nowrap;
+}
+
+.typewriter-measure,
+.typewriter-output {
+  grid-area: content;
+}
+
+.typewriter-measure {
+  visibility: hidden;
+}
+
+.typewriter-output {
+  white-space: nowrap;
+}
+
+.typewriter-cursor {
+  display: inline-block;
+  width: 0.06em;
+  height: 0.85em;
+  margin-left: 0.08em;
+  background: currentColor;
+  animation: typewriter-cursor-blink 0.8s steps(1, end) infinite;
+}
+
+@keyframes typewriter-cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (hover: hover) {
+  .portrait-hover-grayscale {
+    filter: grayscale(1);
+  }
+
+  .group:hover .portrait-hover-grayscale {
+    filter: grayscale(0);
+  }
 }

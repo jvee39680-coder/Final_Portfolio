@@ -1,9 +1,23 @@
-import Image from "next/image";
+import Hero from "./heropage/page";
+import TechnicalOverview from "../components/TechnicalOverview";
+import TechnicalSkillCards from "../components/TechnicalSkillCards";
+import Experience from "../components/Experience";
+import FeaturedWorks from "../components/FeaturedWorks";
+import Credentials from "../components/Credentials";
+import Testimonials from "../components/Testimonials";
+import ContactSection from "../components/ContactSection";
 
 export default function Home() {
   return (
     <main>
-      <p>The environment is set for development</p>
+      <Hero/>
+      <TechnicalOverview />
+      <TechnicalSkillCards />
+      <Experience />
+      <FeaturedWorks />
+      <Credentials />
+      <Testimonials />
+      <ContactSection />
     </main>
   );
 }
