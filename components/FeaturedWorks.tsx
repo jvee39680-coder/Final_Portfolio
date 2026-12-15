@@ -1,6 +1,7 @@
 import Image from "next/image";
 import RandomLetterSwap from "./animations/RandomLetterSwap";
 import ScrollHighlightParagraph from "./animations/ScrollHighlightParagraph";
+import ProjectActions from "./ProjectActions";
 
 type Project = {
   number: string;
@@ -12,6 +13,7 @@ type Project = {
   technologies: string[];
   sourceUrl: string;
   liveUrl?: string;
+  requiresDesktop: boolean;
 };
 
 const featuredProject: Project = {
@@ -25,6 +27,7 @@ const featuredProject: Project = {
   technologies: ["HTML", "CSS", "JavaScript"],
   sourceUrl: "https://github.com/jvee39680-coder/Nyamatusi-Website",
   liveUrl: "https://nyamatusi-website.vercel.app",
+  requiresDesktop: true,
 };
 
 const supportingProjects: Project[] = [
@@ -39,6 +42,7 @@ const supportingProjects: Project[] = [
     technologies: ["React", "Vite", "Tailwind CSS"],
     sourceUrl: "https://github.com/jvee39680-coder/Jafuta-Foundations-Website",
     liveUrl: "https://jafuta-foundations-website.vercel.app",
+    requiresDesktop: true,
   },
   {
     number: "03",
@@ -50,6 +54,7 @@ const supportingProjects: Project[] = [
     imageAlt: "Task Manager app interface on a blue background",
     technologies: ["HTML", "CSS", "JavaScript"],
     sourceUrl: "https://github.com/jvee39680-coder/To-Do-List-App",
+    requiresDesktop: false,
   },
 ];
 
@@ -120,23 +125,10 @@ function ProjectCard({
           ))}
         </div>
 
-        <div className="mt-5 flex flex-wrap gap-3 border-t border-[#171717]/10 pt-4">
-          {actions.map((action) => (
-            <a
-              key={action.label}
-              href={action.href}
-              target="_blank"
-              rel="noreferrer"
-              className={`inline-flex min-h-10 items-center justify-center px-4 font-mono text-[11px] font-semibold uppercase tracking-[0.04em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#111] motion-reduce:transition-none ${
-                action.primary
-                  ? "bg-[#111] text-white hover:bg-[#343434]"
-                  : "border border-[#171717]/25 bg-transparent text-[#171717] hover:bg-[#171717] hover:text-white"
-              }`}
-            >
-              {action.label}
-            </a>
-          ))}
-        </div>
+        <ProjectActions
+          actions={actions}
+          requiresDesktop={project.requiresDesktop}
+        />
       </div>
     </article>
   );

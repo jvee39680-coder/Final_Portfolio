@@ -5,7 +5,15 @@ const skillGroups = [
   {
     title: "Frontend and UI Development",
     number: "01",
-    tags: ["React.js", "Next.js", "Tailwind", "HTML", "JavaScript", "TypeScript"],
+    tags: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "TypeScript",
+    ],
     footer: null,
   },
   {

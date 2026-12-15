@@ -79,7 +79,7 @@ export default function Footer() {
             <RandomLetterSwap text="Building ideas into meaningful web experiences." />
           </h2>
           <ScrollHighlightParagraph className="mt-2 max-w-[46ch] text-xs leading-[1.65] text-[#444]">
-            I&apos;m an aspiring Front-End Developer with a foundation in HTML,
+            I&apos;m an aspiring Full-Stack Developer with a foundation in HTML,
             CSS and JavaScript, currently expanding my skills in React and
             Next.js. I enjoy creating interactive websites, exploring modern
             web technologies, and turning ideas into practical digital

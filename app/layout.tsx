@@ -4,6 +4,7 @@ import Navbar from "../components/Navbar";
 import Sidebar from "../components/sidebar";
 import StartupLoader from "../components/StartupLoader";
 import Footer from "../components/Footer";
+import PortfolioChatbot from "../components/PortfolioChatbot";
 import "./globals.css";
 import "ldrs/react/Pulsar.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Sidebar />
         <div>{children}</div>
         <Footer />
+        <PortfolioChatbot />
         <StartupLoader />
       </body>
     </html>

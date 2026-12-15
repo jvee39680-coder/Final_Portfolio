@@ -13,7 +13,7 @@ export default function Hero() {
         <div className="min-w-0">
           <div className="mb-8 flex flex-wrap items-center gap-4 sm:mb-10">
             <span className="border border-[#bfc4c7] px-3 py-2 font-mono text-[10px] font-medium uppercase tracking-[0.04em] text-[#202225] sm:text-xs">
-              Aspiring full-stack development
+              Aspiring Full-Stack Developer
             </span>
             <span className="font-mono text-xs font-semibold text-[#343434] sm:text-sm">
               Software_Ready: TRUE
